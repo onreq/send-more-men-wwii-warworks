@@ -1,6 +1,6 @@
 # 二战武构 · WWII Warworks
 
-**[下载模组 / Download WWII-Warworks-v1.4.0.zip](https://github.com/onreq/send-more-men-wwii-warworks/raw/main/downloads/v1.4.0/WWII-Warworks-v1.4.0.zip)**　·　[Steam 创意工坊 / Army preset](https://steamcommunity.com/sharedfiles/filedetails/?id=3857051183)　·　[SHA-256](downloads/v1.4.0/WWII-Warworks-v1.4.0.zip.sha256)
+**[下载模组 / Download WWII-Warworks-v1.4.1.zip](https://github.com/onreq/send-more-men-wwii-warworks/raw/main/downloads/v1.4.1/WWII-Warworks-v1.4.1.zip)**　·　[Steam 创意工坊 / Army preset](https://steamcommunity.com/sharedfiles/filedetails/?id=3857051183)　·　[SHA-256](downloads/v1.4.1/WWII-Warworks-v1.4.1.zip.sha256)
 
 SEND MORE MEN · Windows · Steam 1.11.7 · 单机自定义战斗 / Single-player Custom Battle
 
@@ -9,7 +9,7 @@ SEND MORE MEN · Windows · Steam 1.11.7 · 单机自定义战斗 / Single-playe
 **先装模组，再订阅编队。** 工坊编队包含全部 13 种载具，每种 1 台。自己配兵可以跳过订阅。
 
 1. 退出游戏。电脑需要 [Node.js 22 或更高版本](https://nodejs.org/zh-cn/download)。
-2. 下载上方的 `WWII-Warworks-v1.4.0.zip`，完整解压。打开 `WWII-Warworks` 文件夹，保留里面的 `src` 和 `tools`。
+2. 下载上方的 `WWII-Warworks-v1.4.1.zip`，完整解压。打开 `WWII-Warworks` 文件夹，保留里面的 `src` 和 `tools`。
 3. 双击 `安装或还原.cmd`，按 **1** 安装或更新。若找不到游戏，把含有 `SendMoreMen.exe` 的游戏文件夹拖到脚本上，再按 **1**。
 4. 订阅[工坊编队](https://steamcommunity.com/sharedfiles/filedetails/?id=3857051183)，启动游戏，进入「自定义战斗 → 更换军队 → 创意工坊」，选择「二战武构 / WWII WARWORKS」。
 
@@ -20,7 +20,7 @@ SEND MORE MEN · Windows · Steam 1.11.7 · 单机自定义战斗 / Single-playe
 **Install the mod first.** The optional Workshop preset includes one of each of the 13 vehicles. You can also build your own army without subscribing.
 
 1. Close SEND MORE MEN. Install [Node.js 22 or later](https://nodejs.org/en/download) if needed.
-2. Download **WWII-Warworks-v1.4.0.zip** above and extract the entire archive. Keep the `src` and `tools` folders inside `WWII-Warworks`.
+2. Download **WWII-Warworks-v1.4.1.zip** above and extract the entire archive. Keep the `src` and `tools` folders inside `WWII-Warworks`.
 3. Run `Install-or-Restore.cmd` and press **1** to install or update. If the game is missing, drag the folder containing `SendMoreMen.exe` onto the launcher and press **1** again.
 4. Subscribe to the [Workshop preset](https://steamcommunity.com/sharedfiles/filedetails/?id=3857051183), launch the game and open **Custom Battle → Change Army → Workshop → WWII WARWORKS**.
 
@@ -28,17 +28,21 @@ To build your own army, choose **Change Army → WW2 → WWII WARWORKS**. You st
 
 <img src="images/wwii-warworks.jpg" alt="WWII Warworks · 夕阳下的飞机编队 / Aircraft in formation at sunset" width="540">
 
-## 二战武构 v1.4.0
+## 二战武构 v1.4.1
 
 为游戏添加了来自二战的 M4 雪曼、KV-1 重型坦克、P-39 空中眼镜蛇和兰开斯特轰炸机等载具。初版那辆来自一战的圣沙蒙也留在了编队里。
 
-这次给 P-39 和米格-3 添了三架新战斗机，分别是 Re.2005 射手座、P-61 黑寡妇和喷气式的 F-80 流星。还有模组里的第一架重型轰炸机，兰开斯特。它从高空平飞而过，一趟沿航线投下 8 枚炸弹。四款新机都有各自的图标、引擎声、投影和残骸。
+**v1.4.1 修复了六种地面载具的伤害结算。** M18 地狱猫、追猎者、ISU-152、KV-1、M4 雪曼和 M24 霞飞直接命中敌方载具时，现在会正确计入原有的伤害加成。游戏原有的装甲减伤仍然生效，原版现代主战坦克仍可能只掉少量生命。圣沙蒙、飞机、对步兵伤害和范围伤害保持不变。已订阅的编队无需重新订阅。
 
-## What's new in v1.4.0
+**v1.4.0 新增飞机**　给 P-39 和米格-3 添了三架新战斗机，分别是 Re.2005 射手座、P-61 黑寡妇和喷气式的 F-80 流星。还有模组里的第一架重型轰炸机，兰开斯特。它从高空平飞而过，一趟沿航线投下 8 枚炸弹。四款新机都有各自的图标、引擎声、投影和残骸。
+
+## What's new in v1.4.1
 
 WWII Warworks brings the M4 Sherman, KV-1, P-39 Airacobra and Avro Lancaster to SEND MORE MEN. The Saint-Chamond from the first release stays in the lineup as a guest from the First World War.
 
-Three fighters join the P-39 and MiG-3 in this update. There's the Re.2005 Sagittario, the P-61 Black Widow and the F-80 Shooting Star jet. The Lancaster is the mod's first heavy bomber. It flies level over the battlefield and drops eight bombs in a line on each pass. All four new aircraft have their own icons, engine sounds, shadows and wreckage.
+**v1.4.1** fixes a missing direct-hit damage bonus against vehicles for the M18 Hellcat, Hetzer, ISU-152, KV-1, M4 Sherman and M24 Chaffee. The game's armor rules still apply, so modern main battle tanks can still take very little damage. The Saint-Chamond, aircraft, damage to infantry and area damage are unchanged. You can keep your Workshop subscription.
+
+**v1.4.0** added three fighters to fly alongside the P-39 and MiG-3. There's the Re.2005 Sagittario, the P-61 Black Widow and the F-80 Shooting Star jet. The Lancaster is the mod's first heavy bomber. It flies level over the battlefield and drops eight bombs in a line on each pass. All four new aircraft have their own icons, engine sounds, shadows and wreckage.
 
 ## 共 13 种载具 · 13 vehicle types
 
